@@ -5,10 +5,7 @@
 ---
 
 ## About Me  
-- Bachelor of **Computer Engineering** graduate from **Hanoi University of Science and Technology (HUST)**.
-- Working as a **Security Researcher** at **Vingroup** and actively contributing to **BKSEC**.  
-- Passionate about **Reverse Engineering**, **Binary Exploitation**.   
-- Continuously exploring and learning new concepts in **Cybersecurity** and **Offensive Security**.  
+...
 
 ---
 
